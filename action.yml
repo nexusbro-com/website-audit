@@ -1,0 +1,23 @@
+name: NexusBro Website and SEO Audit
+description: 'Free website audit in your run summary: score, top issues and a link to the full report. No key, no account.'
+author: NexusBro
+branding:
+  icon: check-circle
+  color: purple
+inputs:
+  url:
+    description: 'The public address of your website, for example https://example.com'
+    required: true
+  min-score:
+    description: 'Optional, 0 to 100. The run fails when the score is lower. Leave it out and the run never fails.'
+    required: false
+outputs:
+  score:
+    description: 'The score from 0 to 100, empty when there is none'
+  report-url:
+    description: 'The link to the full report'
+  status:
+    description: 'scored, not_scored, unreachable, refused, limit, busy or error'
+runs:
+  using: node24
+  main: action.mjs
