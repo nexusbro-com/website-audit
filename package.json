@@ -1,0 +1,15 @@
+{
+  "name": "nexusbro",
+  "version": "1.0.0",
+  "description": "Free website and SEO audit in your terminal: score, top issues and a link to the full report. No key, no account.",
+  "keywords": ["seo", "seo-audit", "website-audit", "site-audit", "website-checker", "broken-links", "accessibility", "page-speed", "security-headers", "cli"],
+  "homepage": "https://nexusbro.com",
+  "repository": { "type": "git", "url": "git+https://github.com/nexusbro-com/website-audit.git" },
+  "bugs": "https://github.com/nexusbro-com/website-audit/issues",
+  "license": "MIT",
+  "author": "NexusBro (https://nexusbro.com)",
+  "type": "module",
+  "bin": { "nexusbro": "cli.mjs" },
+  "files": ["cli.mjs", "audit.mjs"],
+  "engines": { "node": ">=18.3" }
+}
