@@ -4,6 +4,8 @@ A free audit of any public website, in your terminal or in your GitHub run summa
 
 Want the whole site checked and not only 5 pages? Open [NexusBro.com](https://nexusbro.com/?source=github_action&utm_source=github_action&utm_medium=repo_page&utm_campaign=website_audit): an audit there starts at 10 pages and goes up to 250.
 
+For a ready fix prompt on every finding, start the [14-day trial on NexusBro.com](https://nexusbro.com/membership?source=github_action&utm_source=github_action&utm_medium=repo_page&utm_campaign=website_audit&utm_content=trial_line): up to 250 pages in one audit, and you can cancel anytime before day 15.
+
 ## In your terminal
 
 ```bash
