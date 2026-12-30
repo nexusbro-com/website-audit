@@ -111,6 +111,7 @@ It reads up to 5 pages. The full report lists every issue and gives you one fix 
 - Free audits are limited per website per day. When the limit is reached you see a short note, and a GitHub run does not fail because of it.
 - What is sent to nexusbro.com: the web address you give, and the name and version of this tool. Your code, your repository name and your secrets are not sent.
 - Anyone who has the link can open the report. In a public repository everyone can read the run summary, so do not audit an address you want to keep private.
+- Parts of the report, such as the fix prompt, are written with AI and can be wrong. Read a fix before you put it on your website, and open an issue here when something looks off.
 - Audit only websites you own or may test.
 
 ## Questions
